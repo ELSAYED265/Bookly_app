@@ -1,3 +1,4 @@
+import 'package:bookly_app/Futures/splash/presentasion/view/splash_view.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get_navigation/src/root/get_material_app.dart';
 
@@ -10,7 +11,7 @@ class Bookly extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-    home: splashView(),
+    home: SplashView(),
     );
   }
 }
